@@ -2,10 +2,62 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Mi DApp - Simulación</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenida a Mi DApp</title>
+    
+    <!-- Cargamos Tailwind CSS desde la CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Usamos la fuente "Inter" para un look más moderno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Aplicamos la fuente Inter como la fuente principal del cuerpo */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
 </head>
-<body>
-    <h1>Simulación de mi aplicación blockchain</h1>
-    <p>Esta es una prueba de concepto inicial.</p>
+<!-- 
+  Usamos flexbox para centrar todo el contenido vertical y horizontalmente.
+  - min-h-screen: asegura que el contenedor ocupe al menos toda la altura de la pantalla.
+  - flex, items-center, justify-center: centran el contenido.
+  - bg-gradient-to-br: un fondo degradado bonito.
+  - from-blue-100 to-indigo-200: los colores del degradado.
+  - p-4: un pequeño padding para que en móviles no se pegue a los bordes.
+-->
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-100 to-indigo-200 p-4">
+
+    <!-- 
+      Esta es la tarjeta principal que contiene todo.
+      - bg-white: fondo blanco.
+      - p-10: padding interno generoso.
+      - rounded-xl: bordes bien redondeados.
+      - shadow-2xl: una sombra pronunciada para dar profundidad.
+      - text-center: centramos todo el texto.
+      - max-w-lg: un ancho máximo para que no se estire demasiado en pantallas grandes.
+      - w-full: ocupa todo el ancho disponible en móviles (limitado por max-w-lg).
+    -->
+    <div class="bg-white p-10 rounded-xl shadow-2xl text-center max-w-lg w-full">
+
+        <!-- Título principal -->
+        <h1 class="text-4xl font-bold text-indigo-800 mb-5">
+            Mi primera DApp
+        </h1>
+
+        <!-- Texto explicativo -->
+        <p class="text-lg text-gray-700 mb-10">
+            Esto es una simulación visual para entender los conceptos básicos de una aplicación descentralizada (DApp) y cómo interactúa con la blockchain.
+        </p>
+
+        <!-- Botón de acción grande -->
+        <button class="w-full bg-indigo-600 text-white text-lg font-semibold py-4 px-8 rounded-lg shadow-md hover:bg-indigo-700 transition-colors duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-50">
+            Entrar a la simulación
+        </button>
+
+    </div>
+
 </body>
 </html>
